@@ -1,0 +1,40 @@
+# ---- Secrets / environment ----
+**/.env
+**/.env.local
+**/.env.*.local
+
+# ---- Dependencies ----
+**/node_modules/
+**/vendor/
+
+# ---- Build output ----
+web/dist/
+web/dist-ssr/
+api/public/build/
+api/public/hot
+
+# ---- Laravel runtime ----
+api/storage/framework/cache/data/*
+api/storage/framework/sessions/*
+api/storage/framework/testing/*
+api/storage/framework/views/*
+api/storage/logs/*
+api/bootstrap/cache/*.php
+
+# ---- Databases ----
+*.sqlite
+*.sqlite-journal
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+*.swp
+
+# ---- Temp / scratch ----
+/scratch/
+
+# ---- Office lock files ----
+~$*
